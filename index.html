@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prakriti Tiwari's developer portfolio.">
+  <title>Prakriti Tiwari | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">pt<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <p class="eyebrow">COMPUTER ENGINEERING STUDENT · MUMBAI</p>
+      <h1>Hi, I'm Prakriti<span>.</span><br><em>I build for the web.</em></h1>
+      <p class="intro">I'm a Computer Engineering student at Thakur College of Engineering and Technology, interested in full-stack development and practical AI applications.</p>
+      <a class="button" href="#projects">View my projects <span>↘</span></a>
+    </section>
+
+    <section class="section container about" id="about">
+      <div><p class="eyebrow">01 / ABOUT</p><h2>A little<br><em>about me.</em></h2></div>
+      <div class="section-copy">
+        <p>I enjoy building useful products and understanding how they work, from the data and APIs to the user interface.</p>
+        <p>I'm currently pursuing a BE in Computer Engineering at TCET.</p>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <p class="eyebrow">02 / SKILLS</p>
+        <h2>My toolkit</h2>
+        <div class="skill-list">
+          <div><h3>Languages</h3><p>JavaScript, TypeScript, Java, Python, C, C++, HTML, CSS, SQL</p></div>
+          <div><h3>Frameworks</h3><p>React, Next.js, Node.js, Express.js</p></div>
+          <div><h3>Databases & tools</h3><p>MongoDB, PostgreSQL, MySQL, Prisma, Git, GitHub, Docker, AWS EC2, Postman</p></div>
+          <div><h3>AI</h3><p>Gemini API, RAG, prompt engineering</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <p class="eyebrow">03 / PROJECTS</p>
+      <h2>Selected work</h2>
+      <div class="projects">
+        <article class="project">
+          <span class="number">01</span>
+          <div>
+            <h3>CerePost</h3>
+            <p class="project-type">AI-powered email client</p>
+            <p>An email client with intelligent inbox search, automated drafting and email summaries, using Gmail/Outlook integration and Gemini AI.</p>
+            <div class="tags"><span>Next.js</span><span>React</span><span>TypeScript</span><span>Prisma</span><span>PostgreSQL</span><span>Gemini</span></div>
+          </div>
+        </article>
+        <article class="project">
+          <span class="number">02</span>
+          <div>
+            <h3>Homestay</h3>
+            <p class="project-type">Rental platform</p>
+            <p>An Airbnb-inspired rental platform with user authentication, access control and cloud-based image uploads.</p>
+            <div class="tags"><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Passport</span><span>Cloudinary</span></div>
+          </div>
+        </article>
+        <article class="project">
+          <span class="number">03</span>
+          <div>
+            <h3>BasicVCS</h3>
+            <p class="project-type">Git-style version control system</p>
+            <p>A version control system with a CLI for common commands, commit snapshots stored in AWS S3 and a web dashboard.</p>
+            <div class="tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>AWS S3</span><span>JWT</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <p class="eyebrow">04 / EXPERIENCE</p>
+        <div class="experience-row">
+          <div><h3>Cyber Peace Foundation</h3><p>Cybersecurity Intern</p></div>
+          <span>January 2025</span>
+        </div>
+        <p class="experience-copy">Gained experience in cybersecurity, threat analysis and risk assessment.</p>
+        <div class="education">
+          <p class="eyebrow">EDUCATION</p>
+          <h3>Thakur College of Engineering and Technology</h3>
+          <p>BE in Computer Engineering · 2024 – Present</p>
+          <p>Current GPA: 9.92 / 10</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <p class="eyebrow">05 / CONTACT</p>
+        <h2>Let's connect.</h2>
+        <a class="email" href="mailto:prakritiptiwari@gmail.com">prakritiptiwari@gmail.com ↗</a>
+        <div class="socials">
+          <a href="https://github.com/Prakritiwari" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/prakriti-tiwari-b39534308/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://leetcode.com/u/kritiwari/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><span>© 2026 Prakriti Tiwari</span><a href="#home">Back to top ↑</a></div></footer>
+
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      links.classList.toggle('open', !open);
+    });
+    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
